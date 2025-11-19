@@ -34,10 +34,11 @@ Esta API proporciona funcionalidades para administrar productos de una tienda de
 - **Body (JSON)**: 
     ```json
     {
-        "id_categoria": "numero de categoria",
-        "tipo": "tipo de prenda",
+        "id_categorias": "numero de categoria",
+        "nombre_producto": "tipo de prenda",
+        "precio": "precio de la prenda",
         "talle": "tamaño de la prenda",
-        "precio": "precio de la prenda"
+        "color": "color de la prenda"
     }
     ```
 
@@ -48,9 +49,10 @@ Esta API proporciona funcionalidades para administrar productos de una tienda de
 - **Body (JSON)**: 
     ```json
     {
-        "id_categoria": "numero de categoria",
-        "tipo": "tipo de prenda",
+        "id_categorias": "numero de categoria",
+        "nombre_producto": "tipo de prenda",
+        "precio": "precio de la prenda",
         "talle": "tamaño de la prenda",
-        "precio": "precio de la prenda"
+        "color": "color de la prenda"
     }
     ```
